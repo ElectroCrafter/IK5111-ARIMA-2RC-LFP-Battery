@@ -1,4 +1,3 @@
-# IK5111-ARIMA-2RC-LFP-Battery
 # IK5111 – ARIMA-Based Identification of 2-RC Battery Model (LFP Cell)
 
 This repository contains the IK5111 assignment project focused on **system identification of a Lithium Iron Phosphate (LFP) battery cell** using **ARIMA / ARIMAX time-series modeling**.
